@@ -28,6 +28,21 @@ DOMAIN-SUFFIX,byteplusapi.com,DIRECT
 DOMAIN-SUFFIX,cathat.click,DIRECT
 DOMAIN-SUFFIX,doghat.click,DIRECT
 
+#Apple
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,gala.convection.cn,DIRECT
+# App Store
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN-SUFFIX,itunes.com,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+# iCloud 云盘
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+
 
 #临时
 DOMAIN-SUFFIX,centurygame.com,DIRECT
