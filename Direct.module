@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,aaplimg.com,DIRECT
 # iCloud 云盘
 DOMAIN-SUFFIX,icloud-content.com,DIRECT
 DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+IP-CIDR,17.0.0.0/8,DIRECT,no-resolve
 
 
 #临时
